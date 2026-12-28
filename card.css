@@ -1,0 +1,24 @@
+
+* { box-sizing: border-box }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #f2f1e9;
+  font: 17px/1.5 'DM Sans Variable', sans-serif; color: #252921 }
+.pine { --accent: #185442 }
+.plum { --accent: #75375f }
+.cobalt { --accent: #294dad }
+.brick { --accent: #a23d26 }
+article { width: 744px; display: grid; grid-template-columns: 40% 60%;
+  background: #fffef8; border-radius: 20px; overflow: hidden; box-shadow: 0 12px 28px #37331b14 }
+.poster { display: grid; place-items: center; color: #fff4d7; background: var(--accent) }
+svg { width: 86% }
+.stacked { width: 490px; grid-template-columns: 100% }
+.stacked svg { width: 144px }
+section { display: grid; align-content: center; gap: 20px; padding: 40px; overflow-wrap: anywhere }
+.compact section { gap: 12px; padding: 24px }
+small { color: var(--accent); text-transform: uppercase; letter-spacing: .14em; font-size: 12px; font-weight: 750 }
+h1 { margin: 0; font: 500 48px/1 'Newsreader Variable', serif; letter-spacing: -.04em; text-wrap: balance }
+.stacked h1 { font-size: 39px }
+p { margin: 0; color: #5e6059 }
+aside { border-top: 1px solid #e1e1d8; padding-top: 16px; font-size: 16px; font-weight: 650 }
+span { margin: 0 4px }
+button { border: 0; border-radius: 10px; background: var(--accent); color: white; font: inherit;
+  font-weight: 650; padding: 14px }

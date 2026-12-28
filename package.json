@@ -1,0 +1,1 @@
+{"name":"valence-reservation","dependencies":{"@fontsource-variable/dm-sans":"5.2.8","@fontsource-variable/newsreader":"5.2.8","@sparticuz/chromium":"158.0.1","playwright-core":"1.66.0","react":"18.3.1","react-dom":"18.3.1","vite":"7.3.8"},"private":true,"type":"module"}
